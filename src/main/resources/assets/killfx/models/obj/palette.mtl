@@ -1,0 +1,36 @@
+newmtl rock
+Kd 0.2314 0.1882 0.2196
+newmtl dark
+Kd 0.1098 0.0863 0.1255
+newmtl skin
+Kd 0.3529 0.1647 0.1412
+newmtl lava
+Ke 1.0000 0.3529 0.0706
+newmtl eye
+Ke 1.0000 0.9490 0.4784
+newmtl bone
+Kd 0.8471 0.8118 0.7216
+newmtl robe
+Kd 0.0902 0.0706 0.1216
+newmtl soul
+Ke 0.4235 1.0000 0.8157
+newmtl steel
+Kd 0.6627 0.7059 0.7765
+newmtl wood
+Kd 0.2902 0.1804 0.1176
+newmtl red
+Kd 0.5569 0.0784 0.1255
+newmtl gold
+Kd 0.9098 0.6902 0.1804
+newmtl gem
+Ke 1.0000 0.1569 0.3137
+newmtl face
+Kd 0.8471 0.6471 0.5098
+newmtl white
+Kd 0.9137 0.9255 0.9608
+newmtl halo
+Ke 1.0000 0.9412 0.6275
+newmtl stone
+Kd 0.4235 0.4157 0.4549
+newmtl rune
+Ke 0.6078 0.3608 1.0000

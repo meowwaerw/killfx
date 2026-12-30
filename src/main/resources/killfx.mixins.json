@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.killfx.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

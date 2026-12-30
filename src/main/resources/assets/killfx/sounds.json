@@ -1,0 +1,72 @@
+{
+ "impact": {
+  "sounds": [
+   "killfx:impact"
+  ]
+ },
+ "music.king": {
+  "sounds": [
+   {
+    "name": "killfx:music_king",
+    "stream": true
+   }
+  ]
+ },
+ "sfx.king": {
+  "sounds": [
+   "killfx:sfx_king"
+  ]
+ },
+ "music.reaper": {
+  "sounds": [
+   {
+    "name": "killfx:music_reaper",
+    "stream": true
+   }
+  ]
+ },
+ "sfx.reaper": {
+  "sounds": [
+   "killfx:sfx_reaper"
+  ]
+ },
+ "music.titan": {
+  "sounds": [
+   {
+    "name": "killfx:music_titan",
+    "stream": true
+   }
+  ]
+ },
+ "sfx.titan": {
+  "sounds": [
+   "killfx:sfx_titan"
+  ]
+ },
+ "music.singularity": {
+  "sounds": [
+   {
+    "name": "killfx:music_singularity",
+    "stream": true
+   }
+  ]
+ },
+ "sfx.singularity": {
+  "sounds": [
+   "killfx:sfx_singularity"
+  ]
+ },
+ "music.seraph": {
+  "sounds": [
+   {
+    "name": "killfx:music_seraph",
+    "stream": true
+   }
+  ]
+ },
+ "sfx.seraph": {
+  "sounds": [
+   "killfx:sfx_seraph"
+  ]
+ }
+}

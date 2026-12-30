@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "killfx",
+  "version": "${version}",
+  "name": "KillFX: Cinematic Kills",
+  "description": "Cinematic 3D scenes when you kill another player. Client-side only.",
+  "license": "MIT",
+  "icon": "assets/killfx/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.killfx.KillFxClient"] },
+  "mixins": ["killfx.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
